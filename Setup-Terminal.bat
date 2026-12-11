@@ -1,6 +1,3 @@
-$batPath = "$env:USERPROFILE\Desktop\Setup-Terminal.bat"
-
-$batContent = @'
 @echo off
 title Tasfik Terminal Auto-Setup
 echo ====================================================
@@ -63,12 +60,3 @@ echo ====================================================
 echo   Setup Complete! Restart Windows Terminal now.
 echo ====================================================
 pause
-'@
-
-[System.IO.File]::WriteAllText($batPath, $batContent, [System.Text.Encoding]::ASCII)
-
-# আপনার বর্তমান পিসির দুটি ছবিও ডেস্কটপে সঠিক নামে কপি করে রাখা
-Copy-Item "C:\Users\mdtas\OneDrive\Pictures\Camera Roll\myimageuse.jpeg" "$env:USERPROFILE\Desktop\pwsh-logo.jpeg" -Force
-Copy-Item "C:\Users\mdtas\OneDrive\Pictures\Camera Roll\square-light-logo-901.png" "$env:USERPROFILE\Desktop\cmd-logo.png" -Force
-
-Write-Host "Installer bundle created on Desktop!" -ForegroundColor Green
